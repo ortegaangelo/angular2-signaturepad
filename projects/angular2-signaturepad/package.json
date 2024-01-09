@@ -1,7 +1,7 @@
 {
   "name": "angular2-signaturepad",
   "version": "4.0.0",
-  "description": "Angular2 Component wrapper for szimek / signature_pad forked from wulfsolter / angular2-signaturepad",
+  "description": "Angular2 Component wrapper for szimek / signature_pad [fork from discontinued wulfsolter / angular2-signaturepad]",
   "repository": {
     "type": "git",
     "url": "git+https://gitlab.com/ortegaangelo/angular2-signaturepad.git"
@@ -12,7 +12,7 @@
     "finger",
     "canvas"
   ],
-  "author": "Wulf Solter <wulf@wulf.co.nz> (http://wulf.co.nz)  / Angelo Ortega <angelo.ortega@scale-it.com> (https://scale-it.com)",
+  "author": "Angelo Ortega <angelo.ortega@scale-it.com> (https://scale-it.com)",
   "license": "MIT",
   "bugs": {
     "url": "https://gitlab.com/ortegaangelo/angular2-signaturepad/issues"
