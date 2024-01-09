@@ -5,28 +5,28 @@
   "projects": {
     "angular2-signaturepad": {
       "projectType": "library",
-      "root": "projects/angular2-signaturepad",
-      "sourceRoot": "projects/angular2-signaturepad/src",
+      "root": "projects/angular-signaturepad",
+      "sourceRoot": "projects/angular-signaturepad/src",
       "prefix": "lib",
       "architect": {
         "build": {
           "builder": "@angular-devkit/build-angular:ng-packagr",
           "options": {
-            "tsConfig": "projects/angular2-signaturepad/tsconfig.lib.json",
-            "project": "projects/angular2-signaturepad/ng-package.json"
+            "tsConfig": "projects/angular-signaturepad/tsconfig.lib.json",
+            "project": "projects/angular-signaturepad/ng-package.json"
           },
           "configurations": {
             "production": {
-              "tsConfig": "projects/angular2-signaturepad/tsconfig.lib.prod.json"
+              "tsConfig": "projects/angular-signaturepad/tsconfig.lib.prod.json"
             }
           }
         },
         "test": {
           "builder": "@angular-devkit/build-angular:karma",
           "options": {
-            "main": "projects/angular2-signaturepad/src/test.ts",
-            "tsConfig": "projects/angular2-signaturepad/tsconfig.spec.json",
-            "karmaConfig": "projects/angular2-signaturepad/karma.conf.js"
+            "main": "projects/angular-signaturepad/src/test.ts",
+            "tsConfig": "projects/angular-signaturepad/tsconfig.spec.json",
+            "karmaConfig": "projects/angular-signaturepad/karma.conf.js"
           }
         }
       }

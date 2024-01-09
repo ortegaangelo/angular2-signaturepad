@@ -1,8 +1,8 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { SignaturePad } from './angular2-signaturepad.component';
+import { SignaturePad } from './angular-signaturepad.component';
 
-describe('Angular2SignaturepadComponent', () => {
+describe('AngularSignaturepadComponent', () => {
   let component: SignaturePad;
   let fixture: ComponentFixture<SignaturePad>;
 

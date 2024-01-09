@@ -16,9 +16,9 @@
       "dom"
     ],
     "paths": {
-      "angular2-signaturepad": [
-        "dist/angular2-signaturepad/angular2-signaturepad",
-        "dist/angular2-signaturepad"
+      "angular17-signaturepad": [
+        "dist/angular17-signaturepad/angular-signaturepad",
+        "dist/angular17-signaturepad"
       ]
     },
     "useDefineForClassFields": false
