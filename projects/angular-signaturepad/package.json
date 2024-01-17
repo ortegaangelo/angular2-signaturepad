@@ -1,16 +1,22 @@
 {
-  "name": "angular-signaturepad",
-  "version": "17.0.8",
+  "name": "@ortegaangelo/angular-signaturepad",
+  "version": "17.0.21",
   "description": "Angular Component wrapper for szimek / signature_pad [fork from discontinued wulfsolter / angular2-signaturepad]",
   "repository": {
     "type": "git",
     "url": "git+https://gitlab.com/ortegaangelo/angular-signaturepad.git"
   },
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json"
+  },
   "keywords": [
     "signature",
     "sign",
     "finger",
-    "canvas"
+    "canvas",
+    "pad",
+    "esignature",
+    "esign"
   ],
   "author": "Angelo Ortega <angelo@ortega-holding.com> (https://scale-it.com)",
   "license": "MIT",

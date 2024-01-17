@@ -1,6 +1,6 @@
 {
-  "name": "angular-signaturepad",
-  "version": "17.0.8",
+  "name": "@ortegaangelo/angular-signaturepad",
+  "version": "17.0.12",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
