@@ -1,12 +1,13 @@
 # angular2-signaturepad
-Angular 17 component for [szimek/signature_pad](https://www.npmjs.com/package/signature_pad).
+Angular 17+ component for [szimek/signature_pad](https://www.npmjs.com/package/signature_pad).
 
 # New maintained version
 The original project is no longer maintained. See wulfsolter / angular2-signaturepad.
-I created a fork and will maintain it in the future.
+@ortegaangelo created a fork to migrate to Angular 17.
+This project builds on top of @ortegaangelo/angular-signaturepad to keep the Angular dependencies up to date.
 
 ## Install
-`npm install https://gitlab.com/ortegaangelo/angular-signaturepad --save`
+`npm install @pinetrie/angular-signaturepad --save`
 
 ## Usage example
 
@@ -21,7 +22,7 @@ Options are as per [szimek/signature_pad](https://www.npmjs.com/package/signatur
 
 // import into app module
 
-import { SignaturePadModule } from '@ortegaangelo/angular-signaturepad';
+import { SignaturePadModule } from '@pinetrie/angular-signaturepad';
 
 ...
 
@@ -35,7 +36,7 @@ import { SignaturePadModule } from '@ortegaangelo/angular-signaturepad';
 // then import for use in a component
 
 import { Component, ViewChild } from 'angular2/core';
-import { SignaturePad } from '@ortegaangelo/signature-pad';
+import { SignaturePad } from '@pinetrie/angular-signaturepad';
 
 @Component({
   template: '<signature-pad [options]="signaturePadOptions" (onBeginEvent)="drawStart()" (onEndEvent)="drawComplete()"></signature-pad>'
