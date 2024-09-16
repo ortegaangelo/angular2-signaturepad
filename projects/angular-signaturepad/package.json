@@ -1,10 +1,10 @@
 {
-  "name": "@ortegaangelo/angular-signaturepad",
-  "version": "17.0.21",
-  "description": "Angular Component wrapper for szimek / signature_pad [fork from discontinued wulfsolter / angular2-signaturepad]",
+  "name": "@pinetrie/angular-signaturepad",
+  "version": "18.0.0",
+  "description": "Angular Component wrapper for szimek / signature_pad [fork from discontinued wulfsolter / angular2-signaturepad via @ortegaangelo/angular-signaturepad]",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/ortegaangelo/angular-signaturepad.git"
+    "url": "git+https://gitlab.com/VladanStojanovic/angular2-signaturepad.git"
   },
   "scripts": {
     "build": "ng-packagr -p ng-package.json"
@@ -18,15 +18,19 @@
     "esignature",
     "esign"
   ],
-  "author": "Angelo Ortega <angelo@ortega-holding.com> (https://scale-it.com)",
+  "author": {
+    "name": "PINETRIE DOO",
+    "email": "pinetrie.doo@gmail.com",
+    "url": "https://pinetrie.net"
+  },
   "license": "MIT",
   "bugs": {
-    "url": "https://gitlab.com/ortegaangelo/angular-signaturepad/issues"
+    "url": "https://gitlab.com/VladanStojanovic/angular2-signaturepad/issues"
   },
-  "homepage": "https://gitlab.com/ortegaangelo/angular-signaturepad#readme",
+  "homepage": "https://gitlab.com/VladanStojanovic/angular2-signaturepad#readme",
   "peerDependencies": {
-    "@angular/common": "^17.0.0",
-    "@angular/core": "^17.0.0",
+    "@angular/common": "^18.2.4",
+    "@angular/core": "^18.2.4",
     "signature_pad": "4.1.7"
   },
   "dependencies": {
